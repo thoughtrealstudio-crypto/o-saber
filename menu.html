@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | O Sabor de Opoczno</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,400&family=Montserrat:wght@200;400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="menu-page">
+
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">O SABOR.</a>
+            <ul class="menu-links">
+                <li><a href="index.html#o-nas">O NAS</a></li>
+                <li><a href="index.html#kuchnia">KUCHNIA</a></li>
+                <li><a href="menu.html" class="active">MENU</a></li>
+                <li><a href="index.html#kontakt">KONTAKT</a></li>
+            </ul>
+            <a href="index.html#rezerwacja" class="book-btn">REZERWACJA</a>
+        </div>
+    </nav>
+
+    <header class="subpage-hero">
+        <div class="hero-content reveal">
+            <span class="section-tag">Carta de Manjares</span>
+            <h1>Karta Dań</h1>
+            <div class="separator-gold"></div>
+        </div>
+    </header>
+
+    <main class="menu-content">
+
+        <section class="menu-section reveal">
+            <h2 class="category-title">Entradas <span>/ Przystawki</span></h2>
+            <div class="item-list">
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Amêijoas à Bulhão Pato</h3>
+                        <span class="price">42</span>
+                    </div>
+                    <p class="description">Małże w sosie z białego wina, czosnku, oliwy z oliwek i świeżej kolendry.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Carpaccio de Polvo</h3>
+                        <span class="price">38</span>
+                    </div>
+                    <p class="description">Cienkie plastry ośmiornicy z cytrusową marynatą, kaparami i różowym pieprzem.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-section reveal">
+            <h2 class="category-title">Pratos Principais <span>/ Dania Główne</span></h2>
+            <div class="item-list">
+                <div class="menu-item highlight">
+                    <div class="item-header">
+                        <h3>Bacalhau à Lagareiro</h3>
+                        <span class="price">92</span>
+                    </div>
+                    <p class="description">Pieczony filet z polędwicy dorsza, podawany z gniecionymi ziemniakami, oliwą
+                        extra virgin i konfitowanym czosnkiem.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Arroz de Pato</h3>
+                        <span class="price">68</span>
+                    </div>
+                    <p class="description">Tradycyjny ryż z kaczką, zapiekany z chorizo i plastrami pomarańczy.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Bife à Portuguesa</h3>
+                        <span class="price">85</span>
+                    </div>
+                    <p class="description">Stek z polędwicy wołowej w sosie z wina Madeira, podawany z szynką Presunto i
+                        domowymi frytkami.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-section reveal">
+            <h2 class="category-title">Sobremesas <span>/ Desery</span></h2>
+            <div class="item-list">
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Pudim Abade de Priscos</h3>
+                        <span class="price">26</span>
+                    </div>
+                    <p class="description">Karmelowy pudding z północnej Portugalii z nutą cynamonu i porto.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Pastel de Nata Duo</h3>
+                        <span class="price">22</span>
+                    </div>
+                    <p class="description">Dwie ciepłe babeczki budyniowe, oprószone cukrem pudrem i cynamonem.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 O SABOR DE OPOCZNO. ZAPRASZAMY PONOWNIE.</p>
+    </footer>
+
+    <script>
+        // Reveal animation na scrollu
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+
+</html>

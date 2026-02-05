@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt & Rezerwacje | O Sabor de Opoczno</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,400&family=Montserrat:wght@200;400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="contact-page">
+
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">O SABOR.</a>
+            <ul class="menu-links">
+                <li><a href="index.html#o-nas">O NAS</a></li>
+                <li><a href="index.html#kuchnia">KUCHNIA</a></li>
+                <li><a href="menu.html" class="active">MENU</a></li>
+                <li><a href="index.html#kontakt">KONTAKT</a></li>
+            </ul>
+            <a href="#rezerwacja-form" class="book-btn">REZERWACJA</a>
+        </div>
+    </nav>
+
+    <header class="subpage-hero contact-hero">
+        <div class="hero-content reveal">
+            <span class="section-tag">Contacto e Reservas</span>
+            <h1>Zapraszamy do stołu</h1>
+            <div class="separator-gold"></div>
+        </div>
+    </header>
+
+    <main class="contact-container">
+
+        <section class="dual-gallery reveal">
+            <div class="city-card">
+                <div class="img-wrapper">
+                    <img src="https://media.istockphoto.com/id/1195885149/pl/zdj%C4%99cie/miasto-aveiro-w-p%C3%B3%C5%82nocnej-portugalii-z-kana%C5%82ami-wodnymi-w-nocy.jpg?s=612x612&w=0&k=20&c=W959nqIpgNqshNimUS_0GBPVCJdV8xDn8pK0HxCZO8o="
+                        alt="Aveiro Portugal">
+                    <div class="city-label">Aveiro</div>
+                </div>
+                <p class="city-desc">Inspiracja płynąca z kanałów portugalskiej Wenecji.</p>
+            </div>
+            <div class="city-card">
+                <div class="img-wrapper">
+                    <img src="https://d37rmf1ynyg9aw.cloudfront.net/fit-in/1280x1280/data/v4/resources/images/3ba98ee2-d729-490f-856c-67bbf3cba4a8.jpg"
+                        alt="Opoczno">
+                    <div class="city-label">Opoczno</div>
+                </div>
+                <p class="city-desc">Nasze miejsce na ziemi. Tradycja spotyka nowoczesność.</p>
+            </div>
+        </section>
+
+        <div class="contact-grid">
+            <section class="contact-info reveal">
+                <div class="info-block">
+                    <span class="section-tag">Lokalizacja</span>
+                    <h3>O SABOR DE OPOCZNO</h3>
+                    <p>ul. Biernackiego 1, 26-300 Opoczno</p>
+                    <p class="small-text">Dostępny parking dla gości.</p>
+                </div>
+
+                <div class="info-block">
+                    <span class="section-tag">Kontakt</span>
+                    <p>Tel: +48 500 600 700</p>
+                    <p>E-mail: rezerwacje@osabor.pl</p>
+                </div>
+
+                <div class="info-block">
+                    <span class="section-tag">Social Media</span>
+                    <div class="social-links">
+                        <a href="#">INSTAGRAM</a>
+                        <a href="#">FACEBOOK</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="rezerwacja-form" class="booking-form-wrapper reveal">
+                <span class="section-tag">Rezerwacja online</span>
+                <h2>Zarezerwuj stolik</h2>
+                <form class="elegant-form" id="mainBookingForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Imię i Nazwisko" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="time" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="" disabled selected>Liczba osób</option>
+                            <option>1-2 osoby</option>
+                            <option>3-4 osoby</option>
+                            <option>5-8 osób</option>
+                            <option>Grupa powyżej 8 osób</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Uwagi (np. alergie, okazja specialna)" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn-dark full-width">WYŚLIJ PROŚBĘ O REZERWACJĘ</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 O SABOR DE OPOCZNO. DO ZOBACZENIA.</p>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        document.getElementById('mainBookingForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('Obrigado! Twoje zapytanie zostało wysłane. Potwierdzimy rezerwację telefonicznie.');
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Sabor de Opoczno | Restauracja Portugalska</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;500;600&family=Montserrat:wght@200;400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">O SABOR.</div>
+            <ul class="menu-links">
+                <li><a href="#o-nas">O NAS</a></li>
+                <li><a href="#kuchnia">KUCHNIA</a></li>
+                <li><a href="menu.html">MENU</a></li>
+                <li><a href="kontakt.html">KONTAKT</a></li>
+            </ul>
+            <a href="kontakt.html" class="book-btn">REZERWACJA</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-text reveal">
+            <span class="location">OPOCZNO</span>
+            <h1>Portugalia na talerzu</h1>
+            <p>Elegancja spotyka atlantycki smak</p>
+        </div>
+        <div class="scroll-indicator"></div>
+    </header>
+
+    <section id="o-nas" class="about reveal">
+        <div class="content-wrapper">
+            <div class="text-side">
+                <span class="section-tag">Nasza Historia</span>
+                <h2>Z Aveiro do Opoczna</h2>
+                <hr class="thin-line">
+                <p>O Sabor to nie tylko restauracja. To most łączący tradycję portugalskich portów z gościnnością serca
+                    Polski. Każde danie to opowieść o oceanie, słońcu i pasji do autentycznych składników.</p>
+                <a href="#" class="link-more">DOWIEDZ SIĘ WIĘCEJ</a>
+            </div>
+            <div class="image-side">
+                <div class="img-frame">
+                    <img src="zportugaliidoopoczna.png" alt="Restauracja wnętrze">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kuchnia" class="grid-section">
+        <div class="grid-container">
+            <div class="grid-item reveal">
+                <div class="overlay">
+                    <h3>BACALHAU</h3>
+                </div>
+                <img src="https://www.petitchef.pl/imgupl/recipe/bacalhau-a-bras-od-petitchef--lg-473169p769964.webp"
+                    alt="Dorsz">
+            </div>
+            <div class="grid-item reveal">
+                <div class="overlay">
+                    <h3>VINDOS</h3>
+                </div>
+                <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&q=80&w=600"
+                    alt="Wino">
+            </div>
+            <div class="grid-item reveal">
+                <div class="overlay">
+                    <h3>DOCES</h3>
+                </div>
+                <img src="https://foodandroad.com/wp-content/uploads/2021/04/bola-de-berlim-1-1024x683.jpg"
+                    alt="Desery">
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-preview reveal">
+        <div class="section-title">
+            <h2>Karta Dań</h2>
+            <p>Sezonowe menu oparte na świeżym połowie</p>
+        </div>
+        <div class="menu-list">
+            <div class="menu-row">
+                <span>Polvo à Lagareiro (Ośmiornica)</span>
+                <span class="dots"></span>
+                <span>89 PLN</span>
+            </div>
+            <div class="menu-row">
+                <span>Arroz de Marisco (Ryż z owocami morza)</span>
+                <span class="dots"></span>
+                <span>76 PLN</span>
+            </div>
+            <div class="menu-row">
+                <span>Cataplana de Peixe</span>
+                <span class="dots"></span>
+                <span>95 PLN</span>
+            </div>
+        </div>
+        <div class="center-btn">
+            <a href="menu.html" class="btn-dark">ZOBACZ PEŁNE MENU</a>
+        </div>
+    </section>
+
+    <footer id="kontakt" class="footer reveal">
+        <div class="footer-grid">
+            <div class="footer-info">
+                <h4>KONTAKT</h4>
+                <p>ul. Biernackiego 1<br>26-300 Opoczno</p>
+                <p>+48 500 600 700<br>rezerwacje@osabor.pl</p>
+            </div>
+            <div class="footer-hours">
+                <h4>GODZINY</h4>
+                <p>Wtorek - Czwartek: 13:00 - 22:00</p>
+                <p>Piątek - Niedziela: 12:00 - 23:00</p>
+            </div>
+        </div>
+        <div class="bottom-bar">
+            <p>&copy; 2026 O SABOR DE OPOCZNO. REALIZACJA: DESIGN STUDIO</p>
+        </div>
+    </footer>
+
+    <script>
+        // Reveal on scroll
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+
+</html>
