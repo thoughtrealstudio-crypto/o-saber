@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Menu | O Sabor de Opoczno</title>
     <link rel="stylesheet" href="style.css">
@@ -13,7 +14,7 @@
 
 <body class="menu-page">
 
-    <nav class="main-nav">
+    <nav class="main-nav" id="main-nav">
         <div class="nav-container">
             <a href="index.html" class="logo">O SABOR.</a>
             <ul class="menu-links">
@@ -22,7 +23,12 @@
                 <li><a href="menu.html" class="active">MENU</a></li>
                 <li><a href="index.html#kontakt">KONTAKT</a></li>
             </ul>
-            <a href="index.html#rezerwacja" class="book-btn">REZERWACJA</a>
+            <a href="kontakt.html" class="book-btn">REZERWACJA</a>
+            <button type="button" class="hamburger" id="hamburger" aria-label="Otwórz menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
     </nav>
 
@@ -54,6 +60,13 @@
                     <p class="description">Cienkie plastry ośmiornicy z cytrusową marynatą, kaparami i różowym pieprzem.
                     </p>
                 </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Pastéis de Bacalhau</h3>
+                        <span class="price">27</span>
+                    </div>
+                    <p class="description">Smażone krokiety z dorsza i ziemniaków, często podawane jako przekąska (petisco).</p>
+                </div>
             </div>
         </section>
 
@@ -77,11 +90,53 @@
                 </div>
                 <div class="menu-item">
                     <div class="item-header">
-                        <h3>Bife à Portuguesa</h3>
+                        <h3>Bacalhau com natas</h3>
                         <span class="price">85</span>
+                    </div>
+                    <p class="description">Bakałaj zapiekany w kremowym sosie śmietanowym z ziemniakami.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Bife à Portuguesa</h3>
+                        <span class="price">75</span>
                     </div>
                     <p class="description">Stek z polędwicy wołowej w sosie z wina Madeira, podawany z szynką Presunto i
                         domowymi frytkami.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Bacalhau à Zé do Pipo</h3>
+                        <span class="price">75</span>
+                    </div>
+                    <p class="description">Bakałaj z puree ziemniaczanym i majonezem, zapiekany do złota.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Bacalhau espiritual</h3>
+                        <span class="price">65</span>
+                    </div>
+                    <p class="description">Bakałaj w kremowym sosie beszamelowym z marchewką, zapiekany z serem.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Açorda de marisco</h3>
+                        <span class="price">50</span>
+                    </div>
+                    <p class="description">Gęsta, chlebowa zupa z owocami morza, czosnkiem, kolendrą i jajkiem.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Feijoada</h3>
+                        <span class="price">55</span>
+                    </div>
+                    <p class="description">Gulasz z czarnej fasoli, wołowiny i różnych rodzajów wędzonych mięs (podobny do brazylijskiego, ale często lżejszy).</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Sardinhas Assadas</h3>
+                        <span class="price">65</span>
+                    </div>
+                    <p class="description">Grillowane świeże sardynki, zazwyczaj podawane z gotowanymi ziemniakami i sałatką. Bardzo popularne w lecie.</p>
                 </div>
             </div>
         </section>
@@ -99,9 +154,64 @@
                 <div class="menu-item">
                     <div class="item-header">
                         <h3>Pastel de Nata Duo</h3>
-                        <span class="price">22</span>
+                        <span class="price">28</span>
                     </div>
                     <p class="description">Dwie ciepłe babeczki budyniowe, oprószone cukrem pudrem i cynamonem.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Pudim Flan</h3>
+                        <span class="price">32</span>
+                    </div>
+                    <p class="description">Kremowy, jajeczny pudding karmelowy, podobny do hiszpańskiego flanu, ale często gęstszy.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Toucinho do Céu</h3>
+                        <span class="price">30</span>
+                    </div>
+                    <p class="description">"Słonina Niebios" – bardzo słodkie ciasto migdałowe z dużą ilością żółtek jaj, często z dodatkiem mielonych migdałów.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Ovos Moles de Aveiro</h3>
+                        <span class="price">50</span>
+                    </div>
+                    <p class="description">Małe, słodkie wyroby z żółtek jaj i cukru, zamknięte w cienkich opłatkach ryżowych w kształcie muszelek lub ryb.</p>
+                </div>
+            </div>
+        </section>
+        <section class="menu-section reveal">
+            <h2 class="category-title">Bebidas <span>/ Napoje</span></h2>
+            <div class="item-list">
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Vinho do Porto</h3>
+                        <span class="price">22</span>
+                    </div>
+                    <p class="description">Najbardziej znane portugalskie wino deserowe, pochodzące z doliny rzeki Douro (np. Ruby, Tawny, Vintage).</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Vinho Verde</h3>
+                        <span class="price">35</span>
+                    </div>
+                    <p class="description">Lekkie, orzeźwiające białe wino (czasem różowe lub czerwone) z regionu Minho, znane z lekkiej musującą kwasowości.
+                    </p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Ginjinha</h3>
+                        <span class="price">55</span>
+                    </div>
+                    <p class="description">Słodki likier wiśniowy, tradycyjnie podawany w małym kieliszku, często z wiśnią na dnie. Popularny w Lizbonie.</p>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <h3>Sumo de Laranja</h3>
+                        <span class="price">10</span>
+                    </div>
+                    <p class="description">Świeżo wyciskany sok pomarańczowy.</p>
                 </div>
             </div>
         </section>
@@ -121,6 +231,36 @@
         }, { threshold: 0.1 });
 
         document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Hamburger menu
+        (function () {
+            var hamburger = document.getElementById('hamburger');
+            var nav = document.getElementById('main-nav');
+            var menuLinks = document.querySelectorAll('.menu-links a');
+            if (!hamburger || !nav) return;
+            function closeMenu() {
+                nav.classList.remove('nav-open');
+                hamburger.classList.remove('active');
+                hamburger.setAttribute('aria-label', 'Otwórz menu');
+                document.body.classList.remove('nav-open');
+            }
+            function openMenu() {
+                nav.classList.add('nav-open');
+                hamburger.classList.add('active');
+                hamburger.setAttribute('aria-label', 'Zamknij menu');
+                document.body.classList.add('nav-open');
+            }
+            hamburger.addEventListener('click', function () {
+                if (nav.classList.contains('nav-open')) closeMenu();
+                else openMenu();
+            });
+            menuLinks.forEach(function (link) {
+                link.addEventListener('click', closeMenu);
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') closeMenu();
+            });
+        })();
     </script>
 </body>
 

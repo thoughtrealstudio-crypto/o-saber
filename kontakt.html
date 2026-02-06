@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kontakt & Rezerwacje | O Sabor de Opoczno</title>
     <link rel="stylesheet" href="style.css">
@@ -13,16 +14,21 @@
 
 <body class="contact-page">
 
-    <nav class="main-nav">
+    <nav class="main-nav" id="main-nav">
         <div class="nav-container">
             <a href="index.html" class="logo">O SABOR.</a>
             <ul class="menu-links">
                 <li><a href="index.html#o-nas">O NAS</a></li>
                 <li><a href="index.html#kuchnia">KUCHNIA</a></li>
-                <li><a href="menu.html" class="active">MENU</a></li>
-                <li><a href="index.html#kontakt">KONTAKT</a></li>
+                <li><a href="menu.html">MENU</a></li>
+                <li><a href="index.html#kontakt" class="active">KONTAKT</a></li>
             </ul>
             <a href="#rezerwacja-form" class="book-btn">REZERWACJA</a>
+            <button type="button" class="hamburger" id="hamburger" aria-label="Otwórz menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
     </nav>
 
@@ -66,7 +72,7 @@
 
                 <div class="info-block">
                     <span class="section-tag">Kontakt</span>
-                    <p>Tel: +48 500 600 700</p>
+                    <p>Tel: +48 500 601 356</p>
                     <p>E-mail: rezerwacje@osabor.pl</p>
                 </div>
 
@@ -124,6 +130,36 @@
         }, { threshold: 0.1 });
 
         document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Hamburger menu
+        (function () {
+            var hamburger = document.getElementById('hamburger');
+            var nav = document.getElementById('main-nav');
+            var menuLinks = document.querySelectorAll('.menu-links a');
+            if (!hamburger || !nav) return;
+            function closeMenu() {
+                nav.classList.remove('nav-open');
+                hamburger.classList.remove('active');
+                hamburger.setAttribute('aria-label', 'Otwórz menu');
+                document.body.classList.remove('nav-open');
+            }
+            function openMenu() {
+                nav.classList.add('nav-open');
+                hamburger.classList.add('active');
+                hamburger.setAttribute('aria-label', 'Zamknij menu');
+                document.body.classList.add('nav-open');
+            }
+            hamburger.addEventListener('click', function () {
+                if (nav.classList.contains('nav-open')) closeMenu();
+                else openMenu();
+            });
+            menuLinks.forEach(function (link) {
+                link.addEventListener('click', closeMenu);
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') closeMenu();
+            });
+        })();
 
         document.getElementById('mainBookingForm').addEventListener('submit', function (e) {
             e.preventDefault();
